@@ -1,16 +1,36 @@
-# React + Vite
+✨ Features
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🛒 Browse Products – View all products with images, descriptions, and prices.
 
-Currently, two official plugins are available:
+🔍 Product Details – Click on a product to see detailed information, select color, quantity, and leave comments.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+💬 Order via WhatsApp – Place orders directly through WhatsApp with pre-filled product info.
 
-## React Compiler
+🎨 Color & Quantity Selection – Choose product variations before ordering.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🖼 Image Gallery – Swipe through multiple images of a product.
 
-## Expanding the ESLint configuration
+📍 Store Location – Quickly find store address and contact info.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+📱 Responsive Design – Works on mobile and desktop seamlessly.
+
+🧰 Tech Stack
+Technology	Purpose
+React + Vite	Frontend framework & build tool
+React Router DOM	Navigation between pages
+Firebase Firestore	Real-time product database
+Firebase Storage	Hosting product images
+Tailwind CSS	Responsive styling
+Lucide Icons	Icons for buttons and actions
+
+
+/src
+ ├── components/        # Reusable UI components (ProductCard, Navbar, Footer, etc.)
+ ├── pages/             # Pages for user navigation
+ │    ├── Home.jsx
+ │    ├── ProductDetail.jsx
+ │    ├── Categories.jsx
+ │    └── Contact.jsx
+ ├── firebase/          # Firebase configuration
+ ├── context/           # Context API (if used)
+ └── App.jsx             # Main app component
